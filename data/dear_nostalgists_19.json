@@ -1,21 +1,27 @@
 {
-  "id": 255,
-  "name": "dear nostalgists 19",
-  "author": "gulkap",
-  "creators": [],
-  "verifier": "gulkap",
-  "verification": "https://www.youtube.com/watch?v=LQkFdq4jhyU",
-  "percentToQualify": 80,
-  "records": [
-    {
-      "user": "mv73k",
-      "link": "https://youtu.be/kmtbVxt6sS8",
-      "percent": 100,
-      "hz": 1000
-    }
-  ],
-  "tags": [
-    "Overall",
-    "Nerve Control"
-  ]
+    "id": 255,
+    "name": "dear nostalgists 19",
+    "author": "gulkap",
+    "creators": [],
+    "verifier": "gulkap",
+    "verification": "https://www.youtube.com/watch?v=LQkFdq4jhyU",
+    "percentToQualify": 80,
+    "records": [
+        {
+            "user": "mv73k",
+            "link": "https://youtu.be/kmtbVxt6sS8",
+            "percent": 100,
+            "hz": 1000
+        },
+        {
+            "user": "polskitomeq",
+            "link": "https://youtu.be/b9_bHu3CEFg?is=e41q839URvx10pGp",
+            "percent": 100,
+            "hz": 480
+        }
+    ],
+    "tags": [
+        "Overall",
+        "Nerve Control"
+    ]
 }
